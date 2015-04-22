@@ -8,15 +8,8 @@
 
 
 ```R
-setwd('~/Documents/TIGER_MB/Collaborations/RodneyDishman/')
-#setwd('/Users/anainesvs/Dropbox/TIGER_MB/EthnicityProject/Code')
-setwd('~/Dropbox/TIGER/RodneyDishman/')
 aims<-read.table(file='TIGER_genotypes_P1P2_data4.txt',
        header=TRUE, sep='\t', stringsAsFactors=FALSE )
-
-table(table(aims$snp_name))
-#1469 1489 2958 
-# 261   85  107 
 
 aims$snp_name<-as.character(aims$snp_name)
 
@@ -24,7 +17,6 @@ aims$snp_name<-as.character(aims$snp_name)
 (p<-length(snpid<-unique(aims$snp_name)))
 
 aimsPC  <- matrix(NA, nrow=n, ncol=p)
-
 
 rownames(aimsPC)<-ids
 colnames(aimsPC)<-snpid
@@ -65,7 +57,7 @@ for(i in 1:p){
 
 ```
 
-Well, now that we have read this into R, let's compute G
+Now that we have read the new markers and counted incidence, we will merge this matrix into the larger platform.
 
 
 ```R
