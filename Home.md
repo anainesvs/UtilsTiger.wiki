@@ -1,9 +1,8 @@
 ### Util functions for the TIGER Study
 
 ## Developers
-- Gustavo de los Campos (gdeloscampos@gmail.com)
-- Alexander Grüneberg (alexander.grueneberg@googlemail.com)
-- Paulino Perez (perpdgo@gmail.com)
+- Ana Ines Vazquez (anainesvs@gmail.com)
+- Molly Bray (mbray@austin.utexas.edu)
 
 ### Illumina to raw-ped file
 
