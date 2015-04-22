@@ -1,6 +1,6 @@
 ### Util functions for the TIGER Study
 
-## Developers
+## Contacts
 - Ana Ines Vazquez (anainesvs@gmail.com)
 - Molly Bray (mbray@austin.utexas.edu)
 
