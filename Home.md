@@ -1,7 +1,8 @@
 ### Util functions for the TIGER Study
 
-Contact: Ana Ines Vazquez ( anainesvs@gmail.com) 
-
+Contact: 
+Function: Ana Ines Vazquez ( anainesvs@gmail.com) 
+Data: Molly Bray 
 ### Illumina to raw-ped file
 
 
