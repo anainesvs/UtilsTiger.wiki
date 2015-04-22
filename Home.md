@@ -1,9 +1,9 @@
 ### Util functions for the TIGER Study
 
-Contact:
-
--Ana Ines Vazquez ( anainesvs@gmail.com) 
--Molly Bray 
+## Cibtact
+- Gustavo de los Campos (gdeloscampos@gmail.com)
+- Alexander Grüneberg (alexander.grueneberg@googlemail.com)
+- Paulino Perez (perpdgo@gmail.com)
 
 ### Illumina to raw-ped file
 
