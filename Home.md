@@ -1,6 +1,6 @@
 ### Util functions for the TIGER Study
 
-## Cibtact
+## Developers
 - Gustavo de los Campos (gdeloscampos@gmail.com)
 - Alexander Grüneberg (alexander.grueneberg@googlemail.com)
 - Paulino Perez (perpdgo@gmail.com)
